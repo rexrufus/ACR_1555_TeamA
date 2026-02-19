@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team 1555A - Control Alt Defeat</title>
+    <style>
+        :root {
+            --primary-color: #1a5f7a;
+            --secondary-color: #57c5b6;
+            --background-color: #f8f9fa;
+            --text-color: #212529;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--background-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        a {
+            color: var(--primary-color);
+            text-decoration: underline;
+        }
+
+        a:hover, a:focus {
+            color: #0d3d4d;
+            outline: 2px solid var(--primary-color);
+            outline-offset: 2px;
+        }
+
+        a:focus {
+            outline: 3px solid var(--secondary-color);
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 0.5rem 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0;
+            font-size: 1.25rem;
+        }
+
+        main {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .card h2 {
+            color: var(--primary-color);
+            margin-top: 0;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+
+        th, td {
+            padding: 0.75rem;
+            text-align: left;
+            border-bottom: 1px solid #dee2e6;
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background-color: #f1f3f4;
+        }
+
+        ul, ol {
+            padding-left: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+        }
+
+        .highlight {
+            background-color: #e7f5f4;
+            padding: 1rem;
+            border-left: 4px solid var(--secondary-color);
+            margin: 1rem 0;
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: #ffffff;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* Skip link for accessibility */
+        .skip-link {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: var(--primary-color);
+            color: #ffffff;
+            padding: 8px;
+            z-index: 100;
+        }
+
+        .skip-link:focus {
+            top: 0;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.75rem;
+            }
+
+            main {
+                padding: 1rem;
+            }
+
+            table {
+                font-size: 0.9rem;
+            }
+
+            th, td {
+                padding: 0.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header role="banner">
+        <h1>Control Alt Defeat</h1>
+        <p>VEX IQ Team 1555A</p>
+    </header>
+
+    <main id="main-content" role="main">
+        <section class="card" aria-labelledby="team-info-heading">
+            <h2 id="team-info-heading">Team Information</h2>
+            <table>
+                <caption class="visually-hidden">Team details</caption>
+                <tbody>
+                    <tr>
+                        <th scope="row">Team Name</th>
+                        <td>Control Alt Defeat</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Team Number</th>
+                        <td>1555A</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Competition</th>
+                        <td>VEX IQ Mix and Match 2026</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Platform</th>
+                        <td>VEX IQ 2nd Generation</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card" aria-labelledby="robot-config-heading">
+            <h2 id="robot-config-heading">Robot Configuration</h2>
+            <table>
+                <caption class="visually-hidden">Robot hardware components</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Component</th>
+                        <th scope="col">Type</th>
+                        <th scope="col">Port(s)</th>
+                        <th scope="col">Purpose</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Drivetrain</td>
+                        <td>SmartDrive</td>
+                        <td>5, 4 + Inertial</td>
+                        <td>2-motor, 200mm wheels, 2:1 gear ratio</td>
+                    </tr>
+                    <tr>
+                        <td>FLIP</td>
+                        <td>Motor Group</td>
+                        <td>3, 6</td>
+                        <td>Manipulator mechanism</td>
+                    </tr>
+                    <tr>
+                        <td>Beam_Lift</td>
+                        <td>Motor Group</td>
+                        <td>10, 11</td>
+                        <td>Lifting mechanism for beams</td>
+                    </tr>
+                    <tr>
+                        <td>Pneumatics</td>
+                        <td>Pneumatic</td>
+                        <td>12</td>
+                        <td>BeamGrasp &amp; Claw cylinders</td>
+                    </tr>
+                    <tr>
+                        <td>Distance2</td>
+                        <td>Distance Sensor</td>
+                        <td>2</td>
+                        <td>Standoff detection</td>
+                    </tr>
+                    <tr>
+                        <td>TouchLED9</td>
+                        <td>Touch LED</td>
+                        <td>9</td>
+                        <td>Start trigger/status</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card" aria-labelledby="autonomous-heading">
+            <h2 id="autonomous-heading">Autonomous Program Overview</h2>
+            <p>The autonomous routine is designed for the VEX IQ Mix and Match challenge, focusing on beam manipulation and placement on standoffs.</p>
+
+            <h3>Key Procedures</h3>
+            <ul>
+                <li><strong>Initialize</strong> &ndash; Calibrates robot, sets velocities, motor settings, and gyro reset</li>
+                <li><strong>DriveStraightSegments</strong> &ndash; Drives with heading correction at intervals</li>
+                <li><strong>TurntoHeadingandCorrect</strong> &ndash; Precise turning with PID-like correction</li>
+                <li><strong>BumptoTargetHeading</strong> &ndash; Fine heading adjustment using tolerance-based loop</li>
+            </ul>
+
+            <h3>Autonomous Sequence</h3>
+            <ol>
+                <li>Wait for TouchLED press to start</li>
+                <li>Drive forward 21.75 inches</li>
+                <li>Extend claw pneumatic</li>
+                <li>Turn to 90&deg; heading</li>
+                <li>Drive 15 inches and position FLIP mechanism</li>
+                <li>Execute pickup maneuver with pneumatics</li>
+                <li>Perform standoff search using distance sensor</li>
+                <li>Align and approach standoff</li>
+                <li>Lower Beam_Lift and place beam</li>
+                <li>Signal completion with sound</li>
+            </ol>
+
+            <div class="highlight">
+                <strong>Heading Correction Algorithm:</strong> Uses a tolerance of 2&deg; with 5 consecutive stable readings required before proceeding. This ensures accurate navigation throughout the autonomous routine.
+            </div>
+        </section>
+
+        <section class="card" aria-labelledby="software-heading">
+            <h2 id="software-heading">Software Details</h2>
+            <table>
+                <caption class="visually-hidden">Software configuration</caption>
+                <tbody>
+                    <tr>
+                        <th scope="row">Programming Environment</th>
+                        <td>VEXcode IQ Blocks</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">File Format</th>
+                        <td>.iqblocks (Blockly XML)</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">SDK Version</th>
+                        <td>20230818.11.00.00</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">App Version</th>
+                        <td>4.64.0</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Program Slot</th>
+                        <td>Slot 5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Download Language</th>
+                        <td>Python</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card" aria-labelledby="resources-heading">
+            <h2 id="resources-heading">Resources</h2>
+            <ul>
+                <li><a href="https://www.vexrobotics.com/mix-and-match-manual" target="_blank" rel="noopener noreferrer">VEX IQ Mix and Match Game Manual</a></li>
+                <li><a href="https://www.vexrobotics.com/vexcode" target="_blank" rel="noopener noreferrer">VEXcode Downloads</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <p>&copy; 2026 Team 1555A - Control Alt Defeat. VEX IQ Mix and Match Season.</p>
+    </footer>
+</body>
+</html>
